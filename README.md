@@ -1,6 +1,6 @@
 # NAEEM AI Voice Clone
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/naseeb144383-source/NAEEM-AI-Voice-Clone/blob/main/NAEEM-AI-Voice-Clone-Colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NAEEM-AI-Voice/NAEEM-AI-Voice-Clone/blob/main/NAEEM-AI-Voice-Clone-Colab.ipynb)
 
 Free voice cloning tool — apni awaz clone karo, unlimited script likho, MP3 / WAV download karo. Koi API key nahi.
 
